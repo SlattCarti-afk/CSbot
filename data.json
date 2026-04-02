@@ -1,0 +1,20 @@
+{
+    "triggers": {
+        "4775": true
+    },
+    "auto_delete_channels": [],
+    "log_channel": null,
+    "summary_channel": null,
+    "stats": {
+        "users": {
+            "1021929465988796437": 4
+        },
+        "codes": {
+            "4775": 4
+        }
+    },
+    "messages": {
+        "ephemeral": "Your code was accepted!",
+        "dm": "wsp big dawg"
+    }
+}
